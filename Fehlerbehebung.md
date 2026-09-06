@@ -72,4 +72,4 @@ Logs liegen unter `~/.claude/backups/logs/` als tägliche Dateien.
 > - Kompatibilität: Linux↔Linux und macOS↔macOS vollständig kompatibel, Linux↔macOS kompatibel (außer erweiterten Dateiattributen), Windows kann laut Dokumentation Pfad-Probleme (`\` vs. `/`) verursachen.
 > - Für reinen Quellcode empfiehlt die Dokumentation oft `git clone` statt Backup-Restore, da Dependencies (`npm install` u. ä.) ohnehin automatisch rekonstruiert werden.
 
-Nicht gelöst? [GitHub Issues](https://github.com/MichaelGahnDESIGN/MGD-Backup-Skill/issues) — für Sicherheitsprobleme siehe [Sicherheit](Sicherheit.md).
+Nicht gelöst? [GitHub Issues](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL/issues) — für Sicherheitsprobleme siehe [Sicherheit](Sicherheit.md).

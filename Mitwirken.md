@@ -4,7 +4,7 @@ Aus `CONTRIBUTING.md`, ergänzt um `SECURITY.md` und `CHANGELOG.md`.
 
 ### Bugs melden
 
-Über ein [Issue](https://github.com/MichaelGahnDESIGN/MGD-Backup-Skill/issues) mit: was gemacht wurde, was schiefging, Betriebssystem und Bash-Version, ein Beispielkommando zum Reproduzieren.
+Über ein [Issue](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL/issues) mit: was gemacht wurde, was schiefging, Betriebssystem und Bash-Version, ein Beispielkommando zum Reproduzieren.
 
 ### Features vorschlagen
 
@@ -48,4 +48,4 @@ Für Entwicklung optional empfohlen: `shellcheck` (Bash-Linter) und `yamllint` (
 
 Checkliste aus `CONTRIBUTING.md`: lokal getestet, Tests grün (falls vorhanden), Dokumentation aktualisiert, Commits sauber (kein Debugging-Code), keine Secrets im Commit, Branch aktuell mit `main`.
 
-Fragen dazu: [GitHub Discussions](https://github.com/MichaelGahnDESIGN/MGD-Backup-Skill/discussions) oder [Issues](https://github.com/MichaelGahnDESIGN/MGD-Backup-Skill/issues).
+Fragen dazu: [GitHub Discussions](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL/discussions) oder [Issues](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL/issues).

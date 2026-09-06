@@ -19,7 +19,7 @@ Laut README und `skill.yaml` (`requirements:`):
 >
 > ```bash
 > # Skill-Verzeichnis klonen
-> git clone https://github.com/MichaelGahnDESIGN/MGD-Backup-Skill.git ~/.claude/skills/backup
+> git clone https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL.git ~/.claude/skills/backup
 > ```
 >
 > Oder manuell in Claude Code: Settings → Skills → „MGD-Backup-Skill" → Enable.
@@ -69,4 +69,4 @@ Interaktive Fragen laut `docs/wiki/01-anfaengerleitfaden.md`:
 - [Konfiguration](Konfiguration.md) — Backup-Verzeichnis, Aufbewahrung, Kompression anpassen
 - [Sicherheit](Sicherheit.md) — welche Dateien automatisch ausgeschlossen werden
 
-Fragen oder Probleme? [GitHub Issues](https://github.com/MichaelGahnDESIGN/MGD-Backup-Skill/issues).
+Fragen oder Probleme? [GitHub Issues](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL/issues).
